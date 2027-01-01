@@ -9,3 +9,5 @@
 This notebook formulates PID gain tuning ($K_p, K_i, K_d$) for a DC motor tracking a $1.0\text{ rad/s}$ step reference and compares **Genetic Algorithm (GA)**, **Particle Swarm Optimisation (PSO)**, and **Hybrid GA-PSO** against an untuned PID baseline and Random Search under an identical **1,500 fitness-evaluation budget**.  
 * **To reproduce all results:** Run **Runtime → Restart session and run all**.  
 * **Random seeds:** Single-run demonstrations use `seed = 42`; the 20-run benchmark and sensitivity studies use `seeds = 1..20`.
+
+https://colab.research.google.com/drive/1i8bt9zM9fnQ9CpZehQ98mBBULFOqbuEB
