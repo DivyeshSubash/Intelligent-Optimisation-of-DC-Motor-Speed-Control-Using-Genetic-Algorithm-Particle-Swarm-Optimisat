@@ -10,4 +10,4 @@ This notebook formulates PID gain tuning ($K_p, K_i, K_d$) for a DC motor tracki
 * **To reproduce all results:** Run **Runtime → Restart session and run all**.  
 * **Random seeds:** Single-run demonstrations use `seed = 42`; the 20-run benchmark and sensitivity studies use `seeds = 1..20`.
 
-https://colab.research.google.com/drive/1i8bt9zM9fnQ9CpZehQ98mBBULFOqbuEB
+https://colab.research.google.com/drive/1R9CtB1IuWE87mxonmaVvAKeZwLYdjjpz
